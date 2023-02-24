@@ -20,3 +20,5 @@ bright-purple:		enedwaith
 light orange:		vale
 light pink:		hollin
 ```
+
+The continent numbers follow tha order given above, with empty being 1, forodwaith 2 ... etc
