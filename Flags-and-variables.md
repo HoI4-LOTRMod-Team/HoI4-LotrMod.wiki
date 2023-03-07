@@ -1,3 +1,4 @@
+```
 FLAGS:
 fs_started (global): Fellowship-event has started
 fs_nazgul_sent_to_shire: Mordor has tortured Gollum and sent Nazgul to the shire
@@ -35,3 +36,4 @@ global.fs_eventlog_suffix_targets: Target scopes correspondings to each entry in
 Example: global.fs_eventlog_prefix_targets^0 global.fs_eventlog^0 global.fs_eventlog_suffix_targets^0 == "The Witch King attacks Gandalf"
 global.fs_members: Current members of the fellowship
 country.fs_hunting_party: The hunting party that will attempt to intercept the ring
+```
