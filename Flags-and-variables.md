@@ -1,0 +1,37 @@
+FLAGS:
+fs_started (global): Fellowship-event has started
+fs_nazgul_sent_to_shire: Mordor has tortured Gollum and sent Nazgul to the shire
+fs_arrived_in_rivendell: The ring successfully got to Rivendell
+fs_mirkwood_legolas/tauriel/noone
+fs_erebor_gimli/bombur/noone
+fs_gondor_boromir/faramir/noone
+fs_ring_seized: Some country has seized the ring and the fellowship doesnt exist anymore
+gandalf_imprisoned
+gandalf_saruman_united
+
+VARS:
+global.fs_currentstate: State the fellowship is currently in
+global.fs_steps: How many states the fellowship has advanced in total
+global.fs_days_left_in_state: The amount of days the fellowship will still stay in fs_currentstate
+global.fs_ring_owner: The country that currently owns the ring
+character.health: current health of this character
+character.isdead: Is this character dead
+ROOT.fs_max_casualty_rate: The casualty rate at which an interception will be disengaged
+global.fs_path: The id of the path the fellowship is going
+0: prelude
+1: cross mountains
+2: through moria
+3: past Gundabad
+4: past Isengard
+11/12/13/14: previous + through black gate
+21/22/23/24: previous + through minas morgul
+(historcial path is 22)
+
+ARRAYS:
+global.fs_path_stack: The states that the fellowship will move through in the future
+global.fs_eventlog: Localizations of past events that have happened (use GetTokenLocalizedKey)
+global.fs_eventlog_prefix_targets: Target scopes correspondings to each entry in the eventlog, which are written at the START of each entry.
+global.fs_eventlog_suffix_targets: Target scopes correspondings to each entry in the eventlog, which are written at the END of each entry.
+Example: global.fs_eventlog_prefix_targets^0 global.fs_eventlog^0 global.fs_eventlog_suffix_targets^0 == "The Witch King attacks Gandalf"
+global.fs_members: Current members of the fellowship
+country.fs_hunting_party: The hunting party that will attempt to intercept the ring
