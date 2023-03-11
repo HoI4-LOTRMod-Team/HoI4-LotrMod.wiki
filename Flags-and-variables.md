@@ -9,6 +9,8 @@ fs_gondor_boromir/faramir/noone
 fs_ring_seized: Some country has seized the ring and the fellowship doesnt exist anymore
 gandalf_imprisoned
 gandalf_saruman_united
+fs_country_notified: Country flag of if this country has received the "fellowship entered our territory" event
+fs_early_interception_unlocked: If this country can launch interception attempts BEFORE the fellowship reaches rivendell
 
 VARS:
 global.fs_currentstate: State the fellowship is currently in
