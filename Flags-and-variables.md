@@ -11,6 +11,7 @@ gandalf_imprisoned
 gandalf_saruman_united
 fs_country_notified: Country flag of if this country has received the "fellowship entered our territory" event
 fs_early_interception_unlocked: If this country can launch interception attempts BEFORE the fellowship reaches rivendell
+fs_fellowship_breakup (global): If the fellowship has broken up and now its just Sam & Frodo
 
 VARS:
 global.fs_currentstate: State the fellowship is currently in
