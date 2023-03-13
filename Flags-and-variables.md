@@ -13,6 +13,7 @@ fs_country_notified: Country flag of if this country has received the "fellowshi
 fs_early_interception_unlocked: If this country can launch interception attempts BEFORE the fellowship reaches rivendell
 fs_fellowship_breakup (global): If the fellowship has broken up and now its just Sam & Frodo
 fs_has_used_action (country): If this country has either tried to intercept or helped fellowship
+fs_ring_destroyed (global): set whe ring gets destroyed
 
 VARS:
 global.fs_currentstate: State the fellowship is currently in
