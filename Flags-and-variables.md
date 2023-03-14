@@ -14,6 +14,9 @@ fs_early_interception_unlocked: If this country can launch interception attempts
 fs_fellowship_breakup (global): If the fellowship has broken up and now its just Sam & Frodo
 fs_has_used_action (country): If this country has either tried to intercept or helped fellowship
 fs_ring_destroyed (global): set whe ring gets destroyed
+fs_neutral_attitude (country): Will likely not intercept nor help
+fs_friendly_attitude (country): Will likely help fellowship
+fs_hostile_attitude (country): Will likely try to intercept
 
 VARS:
 global.fs_currentstate: State the fellowship is currently in
