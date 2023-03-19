@@ -1,34 +1,39 @@
-* Dorwinion DOR (No custom focus tree)
-* Dol Guldur DGU (No custom focus tree)
-* Minas Morgul MMO (No custom focus tree)
-* Rhudaur RHD (No custom focus tree)
-* Shire SHI (Outdated custom focus tree)
-* Erebor ERE (Outdated custom focus tree)
-* Enedwaith ENE (No custom focus tree)
-* Lindon LIN (No custom focus tree)
-* Entwood ENT (Outdated custom focus tree)
-* Ithilien ITH (No custom focus tree)
-* Cardolan CAR (No custom focus tree)
-* Harlindon HLI (No custom focus tree)
-* Dale DAL (No custom focus tree)
-* Rivendell RIV (Outdated custom focus tree)
-* Angmar ANG (Outdated custom focus tree)
-* Spiders SPI (Outdated custom focus tree)
-* Arthedain ART (Outdated custom focus tree)
-* Anduin VAL (No custom focus tree)
-* Moria MOA (Outdated custom focus tree)
-* Orc Moria MOC (Outdated custom focus tree)
-* Dagorlad DAG (No custom focus tree)
-* Khand KND (Outdated custom focus tree)
-* Isengard ISE (Outdated custom focus tree)
-* Rohan ROH (Outdated custom focus tree)
-* Umbar UMB (No custom focus tree)
-* Rhun RHU (Updated custom focus tree)
-* Lothlorien LTH (Outdated custom focus tree)
-* Pellardur PEL (No custom focus tree)
-* Mirkwood MIR (Outdated custom focus tree)
-* Forodwaith NEP (No custom focus tree)
-* Mordor MOR (Updated custom focus tree)
-* Harad HAR (Updated custom focus tree)
-* Gondor GON (Outdated custom focus tree)
-* Gundabad GUN (No custom focus tree)
+N (No custom focus tree)
+O (Outdated custom focus tree)
+U (Updated custom focus tree)
+***
+# List of countries
+* Dorwinion DOR 
+* Dol Guldur DGU N
+* Minas Morgul MMO N
+* Rhudaur RHD N
+* Shire SHI 
+* Erebor ERE O
+* Enedwaith ENE N
+* Lindon LIN N
+* Entwood ENT O
+* Ithilien ITH N
+* Cardolan CAR N
+* Harlindon HLI N
+* Dale DAL N
+* Rivendell RIV O
+* Angmar ANG O
+* Spiders SPI O
+* Arthedain ART O
+* Anduin VAL N
+* Moria MOA O
+* Orc Moria MOC O
+* Dagorlad DAG N
+* Khand KND O
+* Isengard ISE O
+* Rohan ROH O
+* Umbar UMB N
+* Rhun RHU U
+* Lothlorien LTH O
+* Pellardur PEL N
+* Mirkwood MIR O
+* Forodwaith NEP N
+* Mordor MOR U
+* Harad HAR U
+* Gondor GON O
+* Gundabad GUN N
