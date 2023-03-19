@@ -9,6 +9,7 @@ fs_gondor_boromir/faramir/noone
 fs_ring_seized: Some country has seized the ring and the fellowship doesnt exist anymore
 gandalf_imprisoned
 gandalf_saruman_united
+saruman_betrayed_sauron
 fs_country_notified: Country flag of if this country has received the "fellowship entered our territory" event
 fs_early_interception_unlocked: If this country can launch interception attempts BEFORE the fellowship reaches rivendell
 fs_fellowship_breakup (global): If the fellowship has broken up and now its just Sam & Frodo
