@@ -1,34 +1,34 @@
-Dorwinion DOR
-Dol Guldur DGU
-Minas Morgul MMO
-Rhudaur RHD
-Shire SHI
-Erebor ERE
-Enedwaith ENE
-Lindon LIN
-Entwood ENT
-Ithilien ITH
-Cardolan CAR
-Harlindon HLI
-Dale DAL
-Rivendell RIV
-Angmar ANG
-Spiders SPI
-Arthedain ART
-Anduin VAL
-Moria MOA
-Orc Moria MOC
-Dagorlad DAG
-Khand KND
-Isengard ISE
-Rohan ROH
-Umbar UMB
-Rhun RHU
-Lothlorien" LTH
-Pellardur PEL
-Mirkwood MIR
-Forodwaith NEP
-Mordor MOR
-Harad HAR
-Gondor GON
-Gundabad GUN
+* Dorwinion DOR (No custom focus tree)
+* Dol Guldur DGU (No custom focus tree)
+* Minas Morgul MMO (No custom focus tree)
+* Rhudaur RHD (No custom focus tree)
+* Shire SHI (Outdated custom focus tree)
+* Erebor ERE (Outdated custom focus tree)
+* Enedwaith ENE (No custom focus tree)
+* Lindon LIN (No custom focus tree)
+* Entwood ENT (Outdated custom focus tree)
+* Ithilien ITH (No custom focus tree)
+* Cardolan CAR (No custom focus tree)
+* Harlindon HLI (No custom focus tree)
+* Dale DAL (No custom focus tree)
+* Rivendell RIV (Outdated custom focus tree)
+* Angmar ANG (Outdated custom focus tree)
+* Spiders SPI (Outdated custom focus tree)
+* Arthedain ART (Outdated custom focus tree)
+* Anduin VAL (No custom focus tree)
+* Moria MOA (Outdated custom focus tree)
+* Orc Moria MOC (Outdated custom focus tree)
+* Dagorlad DAG (No custom focus tree)
+* Khand KND (Outdated custom focus tree)
+* Isengard ISE (Outdated custom focus tree)
+* Rohan ROH (Outdated custom focus tree)
+* Umbar UMB (No custom focus tree)
+* Rhun RHU (Updated custom focus tree)
+* Lothlorien LTH (Outdated custom focus tree)
+* Pellardur PEL (No custom focus tree)
+* Mirkwood MIR (Outdated custom focus tree)
+* Forodwaith NEP (No custom focus tree)
+* Mordor MOR (Updated custom focus tree)
+* Harad HAR (Updated custom focus tree)
+* Gondor GON (Outdated custom focus tree)
+* Gundabad GUN (No custom focus tree)
