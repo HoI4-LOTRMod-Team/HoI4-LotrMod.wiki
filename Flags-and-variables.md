@@ -17,6 +17,7 @@ fs_ring_destroyed (global): set whe ring gets destroyed
 fs_neutral_attitude (country): Will likely not intercept nor help
 fs_friendly_attitude (country): Will likely help fellowship
 fs_hostile_attitude (country): Will likely try to intercept
+fs_arwen_sent (global): Has Rivendell sent Arwen west to help the fellowship?
 
 VARS:
 global.fs_currentstate: State the fellowship is currently in
