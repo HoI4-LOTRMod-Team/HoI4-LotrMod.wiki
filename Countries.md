@@ -3,11 +3,11 @@ O (Outdated custom focus tree)
 U (Updated custom focus tree)
 ***
 # List of countries
-* Dorwinion (DOR)
+* Dorwinion (DOR) **N**
 * Dol Guldur (DGU) **N**
 * Minas Morgul (MMO) **N**
 * Rhudaur (RHD) **N**
-* Shire (SHI) 
+* Shire (SHI) **O**
 * Erebor (ERE) **O**
 * Enedwaith (ENE) **N**
 * Lindon (LIN) **N**
