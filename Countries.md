@@ -3,37 +3,37 @@ O (Outdated custom focus tree)
 U (Updated custom focus tree)
 ***
 # List of countries
-* Dorwinion DOR 
-* Dol Guldur DGU N
-* Minas Morgul MMO N
-* Rhudaur RHD N
-* Shire SHI 
-* Erebor ERE O
-* Enedwaith ENE N
-* Lindon LIN N
-* Entwood ENT O
-* Ithilien ITH N
-* Cardolan CAR N
-* Harlindon HLI N
-* Dale DAL N
-* Rivendell RIV O
-* Angmar ANG O
-* Spiders SPI O
-* Arthedain ART O
-* Anduin VAL N
-* Moria MOA O
-* Orc Moria MOC O
-* Dagorlad DAG N
-* Khand KND O
-* Isengard ISE O
-* Rohan ROH O
-* Umbar UMB N
-* Rhun RHU U
-* Lothlorien LTH O
-* Pellardur PEL N
-* Mirkwood MIR O
-* Forodwaith NEP N
-* Mordor MOR U
-* Harad HAR U
-* Gondor GON O
-* Gundabad GUN N
+* Dorwinion (DOR)
+* Dol Guldur (DGU) **N**
+* Minas Morgul (MMO) **N**
+* Rhudaur (RHD) **N**
+* Shire (SHI) 
+* Erebor (ERE) **O**
+* Enedwaith (ENE) **N**
+* Lindon (LIN) **N**
+* Entwood (ENT) **O**
+* Ithilien (ITH) **N**
+* Cardolan (CAR) **N**
+* Harlindon (HLI) **N**
+* Dale (DAL) **N**
+* Rivendell (RIV) **O**
+* Angmar (ANG) **O**
+* Spiders (SPI) **O**
+* Arthedain (ART) **O**
+* Anduin (VAL) **N**
+* Moria (MOA) **O**
+* Orc Moria (MOC) **O**
+* Dagorlad (DAG) **N**
+* Khand (KND) **O**
+* Isengard (ISE) **O**
+* Rohan (ROH) **O**
+* Umbar (UMB) **N**
+* Rhun (RHU) **U**
+* Lothlorien (LTH) **O**
+* Pellardur (PEL) **N**
+* Mirkwood (MIR) **O**
+* Forodwaith (NEP) **N**
+* Mordor (MOR) **U**
+* Harad (HAR) **U**
+* Gondor (GON) **O**
+* Gundabad (GUN) **N**
