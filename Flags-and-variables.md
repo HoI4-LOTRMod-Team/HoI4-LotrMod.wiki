@@ -3,6 +3,7 @@ FLAGS:
 fs_started (global): Fellowship-event has started
 fs_nazgul_sent_to_shire: Mordor has tortured Gollum and sent Nazgul to the shire
 fs_arrived_in_rivendell: The ring successfully got to Rivendell
+fs_fellowship_departed: The fellowship has departe from Rivendell
 fs_mirkwood_legolas/tauriel/noone
 fs_erebor_gimli/bombur/noone
 fs_gondor_boromir/faramir/noone
