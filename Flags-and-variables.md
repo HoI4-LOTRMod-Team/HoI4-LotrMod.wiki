@@ -21,6 +21,8 @@ fs_hostile_attitude (country): Will likely try to intercept
 fs_arwen_sent (global): Has Rivendell sent Arwen west to help the fellowship?
 fs_interceptions_disabled (country): This country is not allowed to launch interception attempts
 fs_gandalf_left_fellowship (global): Gandalf has either been killed, plunged into the abyss, or left at Sarn Gebir
+gandalf_allowed_into_rohan
+gandalf_denied_access_rohan
 
 VARS:
 global.fs_currentstate: State the fellowship is currently in
