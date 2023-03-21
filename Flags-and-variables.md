@@ -24,6 +24,9 @@ fs_interceptions_disabled (country): This country is not allowed to launch inter
 fs_gandalf_left_fellowship (global): Gandalf has either been killed, plunged into the abyss, or left at Sarn Gebir
 gandalf_allowed_into_rohan
 gandalf_denied_access_rohan
+fs_never_send_on_interception (character): AI will not use this character for hunting party
+fs_avoid_sending_on_interception (character): AI will avoid using this character for hunting party
+fs_strongly_avoid_sending_on_interception (character): AI will strongly avoid using this character for hunting party
 
 VARS:
 global.fs_currentstate: State the fellowship is currently in
