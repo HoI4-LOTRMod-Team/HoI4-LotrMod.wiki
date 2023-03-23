@@ -1,5 +1,8 @@
+# Flags
+
+## Global flags
+
 ```
-FLAGS:
 fs_started (global): Fellowship-event has started
 fs_nazgul_sent_to_shire: Mordor has tortured Gollum and sent Nazgul to the shire
 fs_arrived_in_rivendell: The ring successfully got to Rivendell
@@ -11,23 +14,36 @@ fs_ring_seized: Some country has seized the ring and the fellowship doesnt exist
 gandalf_imprisoned
 gandalf_saruman_united
 saruman_betrayed_sauron
-fs_country_notified: Country flag of if this country has received the "fellowship entered our territory" event
-fs_early_interception_unlocked: If this country can launch interception attempts BEFORE the fellowship reaches rivendell
 fs_fellowship_breakup (global): If the fellowship has broken up and now its just Sam & Frodo
-fs_has_used_action (country): If this country has either tried to intercept or helped fellowship
 fs_ring_destroyed (global): set whe ring gets destroyed
-fs_neutral_attitude (country): Will likely not intercept nor help
-fs_friendly_attitude (country): Will likely help fellowship
-fs_hostile_attitude (country): Will likely try to intercept
 fs_arwen_sent (global): Has Rivendell sent Arwen west to help the fellowship?
-fs_interceptions_disabled (country): This country is not allowed to launch interception attempts
 fs_gandalf_left_fellowship (global): Gandalf has either been killed, plunged into the abyss, or left at Sarn Gebir
 gandalf_allowed_into_rohan
 gandalf_denied_access_rohan
+```
+## Country flags
+
+```
+FLAGS:
+fs_country_notified: Country flag of if this country has received the "fellowship entered our territory" event
+fs_early_interception_unlocked: If this country can launch interception attempts BEFORE the fellowship reaches rivendell
+fs_has_used_action (country): If this country has either tried to intercept or helped fellowship
+fs_neutral_attitude (country): Will likely not intercept nor help
+fs_friendly_attitude (country): Will likely help fellowship
+fs_hostile_attitude (country): Will likely try to intercept
+fs_interceptions_disabled (country): This country is not allowed to launch interception attempts
+```
+## Character flags
+
+```
 fs_never_send_on_interception (character): AI will not use this character for hunting party
 fs_avoid_sending_on_interception (character): AI will avoid using this character for hunting party
 fs_strongly_avoid_sending_on_interception (character): AI will strongly avoid using this character for hunting party
+```
 
+# Variables and Arrays
+
+```
 VARS:
 global.fs_currentstate: State the fellowship is currently in
 global.fs_steps: How many states the fellowship has advanced in total
