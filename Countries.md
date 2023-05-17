@@ -17,7 +17,7 @@ U (Updated custom focus tree)
 * Harlindon (HLI) **N**
 * Dale (DAL) **N**
 * Rivendell (RIV) **O**
-* Angmar (ANG) **O**
+* Angmar (ANG) **U**
 * Spiders (SPI) **O**
 * Arthedain (ART) **O**
 * Anduin (VAL) **N**
