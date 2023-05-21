@@ -1,0 +1,1 @@
+Here you can find all the information you would need to make a submod. If you still cant find certain information or you have other kind of questions. You can join our discord server and ask them there. [https://discord.gg/XdQ3GbACPW](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=https://discord.gg/XdQ3GbACPW) 
