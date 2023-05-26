@@ -190,6 +190,8 @@ Bomber Fellbeast | bomber_fellbeast | strat_bomber_equipment_1 | bomber
 Orc Battering-ram | orc_battering_ram | orc_siege_equipment_1 | heavy_armor
   |   |   |  
 GROND | grond | orc_siege_equipment_2 | grond_battalion
+  |   |   |  
+Troll | troll | archetype_troll_equipment | troll_units
 
 
 
