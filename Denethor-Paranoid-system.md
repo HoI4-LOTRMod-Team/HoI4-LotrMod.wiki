@@ -9,3 +9,4 @@ The following things will trigger an increase of paranoid:
 The following can be done to decrease paranoid:
 * By completing the focus "Limit Denethor militair power"
 * By completing the focus "Limit Denethor political power"
+* By completing the "Hold a military parade" decision
