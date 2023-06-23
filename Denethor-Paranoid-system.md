@@ -1,4 +1,5 @@
-## ATTENTION THIS IS NOT IN THE MOD YET. WILL BE ADDED IN THE NEXT UPDATE
+
+**ATTENTION THIS IS NOT IN THE MOD YET. WILL BE ADDED IN THE NEXT UPDATE**
 When starting as Gondor you will have to deal with Denethor getting more and more paranoid about the situation going on with Mordor.
 
 The following things will trigger an increase of paranoid:
