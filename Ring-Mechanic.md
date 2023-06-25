@@ -82,3 +82,4 @@ This example adds a message of "Mordor takes the ring". This is what each line d
 - The final line makes sure the eventlog has a maximum length of 25. The eventlog is displayed through a recursive, scripted localization (`DisplayRingEventLog`). The limit on recursion depth is quite low, so remember calling this, or you will get faulty stuff in the log.
 
 For specific/custom events, the prefix and suffix targets will likely bothj be 0.
+Whether they are 0 or not, make sure to have all four lines of code. Otherwise you risk screwing up the eventlog entirely :O
