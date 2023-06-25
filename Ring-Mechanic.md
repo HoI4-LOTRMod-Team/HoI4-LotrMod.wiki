@@ -80,3 +80,5 @@ This example adds a message of "Mordor takes the ring". This is what each line d
 - The second line adds a 0 as the suffix (this message doesn't have/need one. Even if not required, you need to add *something* to the array. A 0 will do)
 - The thirds line defines the message. In this case " takes the ring."
 - The final line makes sure the eventlog has a maximum length of 25. The eventlog is displayed through a recursive, scripted localization (`DisplayRingEventLog`). The limit on recursion depth is quite low, so remember calling this, or you will get faulty stuff in the log.
+
+For specific/custom events, the prefix and suffix targets will likely bothj be 0.
