@@ -3,6 +3,7 @@
 ## Global flags
 
 ```
+mordor_gondor_war: Gondor and Mordor have at some point been at war
 fs_started (global): Fellowship-event has started
 fs_nazgul_sent_to_shire: Mordor has tortured Gollum and sent Nazgul to the shire
 fs_arrived_in_rivendell: The ring successfully got to Rivendell
