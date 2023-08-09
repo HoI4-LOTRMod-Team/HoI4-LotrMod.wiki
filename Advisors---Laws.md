@@ -14,7 +14,7 @@ Why is it like this and what is the difference? Well, character-slots benefit fr
 
 ## Characters
 
-When it comes to *characters*, the generic ones can be found in `history/general/lotr_generic_advisors.txt`, whilst the non-generic ones are in `history/countrties/(...).txt and common/characters/(...).txt`. Generic ones are assigned based on the starting-'race' of the country.
+When it comes to *characters*, the generic ones can be found in `history/general/lotr_generic_advisors.txt`, whilst the non-generic ones are in `history/countries/(...).txt and common/characters/(...).txt`. Generic ones are assigned based on the starting-'race' of the country.
 
 ## Ideas
 
