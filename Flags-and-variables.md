@@ -21,6 +21,9 @@ fs_arwen_sent (global): Has Rivendell sent Arwen west to help the fellowship?
 fs_gandalf_left_fellowship (global): Gandalf has either been killed, plunged into the abyss, or left at Sarn Gebir
 gandalf_allowed_into_rohan
 gandalf_denied_access_rohan
+rohan_has_fallen: Rohan has fallen to the forces of evil
+rivendell_has_fallen: Rivendell has fallen to the forces of evil
+gondor_has_fallen: Gondor has fallen to the forces of evil
 ```
 ## Country flags
 
@@ -50,6 +53,8 @@ global.fs_currentstate: State the fellowship is currently in
 global.fs_steps: How many states the fellowship has advanced in total
 global.fs_days_left_in_state: The amount of days the fellowship will still stay in fs_currentstate
 global.fs_ring_owner: The country that currently owns the ring
+global.ring_mor_attempts_made: The interception attempts mordor has made
+global.ring_mor_max_attempts: The maximum interception attempts mordor is allowed to make
 character.health: current health of this character
 character.isdead: Is this character dead
 ROOT.fs_max_casualty_rate: The casualty rate at which an interception will be disengaged
