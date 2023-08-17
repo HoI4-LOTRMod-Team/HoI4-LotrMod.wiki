@@ -100,6 +100,7 @@ global: ea_special_advanced_resolutions_unlocked
 
 VARS:
 global: ea_current_resolution
+global: ea_current_resolution_proposer (country)
 country: elven_alliance_proposal_cost
 
 ARRAYS:
