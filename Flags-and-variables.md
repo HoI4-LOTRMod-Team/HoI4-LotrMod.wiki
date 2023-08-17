@@ -77,3 +77,33 @@ Example: global.fs_eventlog_prefix_targets^0 global.fs_eventlog^0 global.fs_even
 global.fs_members: Current members of the fellowship
 country.fs_hunting_party: The hunting party that will attempt to intercept the ring
 ```
+
+## Elven-Assembly Stuff
+
+```
+FLAGS:
+global: ea_vote_in_progress
+global: ea_type_hegemony
+global: ea_type_martial
+global: ea_type_union
+global: ea_assembly_in_recess
+country: is_elven_alliance_member
+
+global: ea_trade_resolutions_unlocked
+global: ea_trade_advanced_resolutions_unlocked
+global: ea_peace_resolutions_unlocked
+global: ea_peace_advanced_resolutions_unlocked
+global: ea_research_resolutions_unlocked
+global: ea_research_advanced_resolutions_unlocked
+global: ea_special_resolutions_unlocked
+global: ea_special_advanced_resolutions_unlocked
+
+VARS:
+global: ea_current_resolution
+country: elven_alliance_proposal_cost
+
+ARRAYS:
+global.elven_alliance_members_against
+global.elven_alliance_members_in_favour
+global.elven_alliance_members_abstain
+```
