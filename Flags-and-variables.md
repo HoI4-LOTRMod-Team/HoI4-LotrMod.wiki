@@ -104,6 +104,7 @@ global: ea_current_resolution_proposer (country)
 country: elven_alliance_proposal_cost
 
 ARRAYS:
+global.elven_alliance_members
 global.elven_alliance_members_against
 global.elven_alliance_members_in_favour
 global.elven_alliance_members_abstain
