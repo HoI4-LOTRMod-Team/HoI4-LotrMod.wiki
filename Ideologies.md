@@ -65,6 +65,6 @@ Below is a (slightly outdated) graph on our current automatic switches.
 ### AI and idealogies:
 By adding the following to the effects of a focus tree will the AI know what ideology path they are going down.
 `set_country_flag = path_going_unaligned`
-_This example will let them know its a unaligned path_
+_This example will let them know its a unaligned path_<br />
 This will let them know for example what advisor to hire. You yourself can also use this for things. You can check it by using the following:
 `has_country_flag = path_going_unaligned`
