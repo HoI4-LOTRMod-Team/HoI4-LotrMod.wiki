@@ -43,7 +43,7 @@ Our icons are located in gfx\interface\ideologies\subideology_icons and declared
 
 ### Sub-ideology / Stance switching
 
-Switching from one stance to another, is as simple as running (for example) "set_country_leader_ideology = isolationist".
+Switching from one stance to another is as simple as running (for example) "set_country_leader_ideology = isolationist".
 
 Some stances will switch automatically based on circumstance.
 For example, an isolationist power will typically become defensive when attacked, and a domineering power will stop being domineering when puppeted.
@@ -61,3 +61,10 @@ Below is a (slightly outdated) graph on our current automatic switches.
 - Declare th icon in interface/subideology_icons.gfx
 - Add localization and icon into scripted_localisation/subideology_scripted_localization.txt
 - Add any desired auto-changes into events/SubIdeologyEvents.txt
+
+### AI and idealogies:
+By adding the following to the effects of a focus tree will the AI know what ideology path they are going down.
+`set_country_flag = path_going_unaligned`
+_This example will let them know its a unaligned path_
+This will let them know for example what advisor to hire. You yourself can also use this for things. You can check it by using the following:
+`has_country_flag = path_going_unaligned`
