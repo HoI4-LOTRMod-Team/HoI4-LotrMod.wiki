@@ -110,88 +110,88 @@ To help with the confusion, here's what each equipment-type translates into:
 
 
 
-LOTR Unit | Tech | Equipment | Unit
--- | -- | -- | --
+LOTR Unit | Tech | Equipment | Unit | Equipment-Type
+-- | -- | -- | -- | --
+  |   |   |   |  
+Wagons | motorised_infantry | motorized_equipment_1 | motorized | motorized
+  |   |   |  |
+Archer-Chariots | motorized_rocket_unit | motorized_rocket_equipment_1 | motorized_rocket_brigade | artillery/motorized/rocket
+  | motorized_rocket_unit2 | motorized_rocket_equipment_2 |  | 
   |   |   |  
-Wagons | motorised_infantry | motorized_equipment_1 | motorized
-  |   |   |  
-Archer-Chariots | motorized_rocket_unit | motorized_rocket_equipment_1 | motorized_rocket_brigade
-  | motorized_rocket_unit2 | motorized_rocket_equipment_2 |  
-  |   |   |  
-Chariots | mechanised_infantry | mechanized_equipment_1 | mechanised
-  | mechanised_infantry2 | mechanized_equipment_2 |  
-  | mechanised_infantry3 | mechanized_equipment_3 |  
-  |   |   |  
-Trading Caravan | basic_train | train_equipment_1 |  
-  | wartime_train | train_equipment_2 |  
-  |   |   |  
-Light Cavalry | gwtank | gw_tank_equipment | light_armor
-  | basic_light_tank | light_tank_equipment_1 |  
-  | improved_light_tank | light_tank_equipment_2 |  
-  | advanced_light_tank | light_tank_equipment_3 |  
-  |   |   |  
-Lancers | basic_light_td | light_tank_destroyer_equipment_1 | light_tank_destroyer_brigade
-  | improved_light_td | light_tank_destroyer_equipment_2 |  
-  | advanced_light_td | light_tank_destroyer_equipment_3 |  
-  |   |   |  
-Mounted Archers | basic_light_art | light_tank_artillery_equipment_1 | light_sp_artillery_brigade
-  | improved_light_art | light_tank_artillery_equipment_2 |  
-  | advanced_light_art | light_tank_artillery_equipment_3 |  
-  |   |   |  
-Heavy Cavalry | basic_medium_tank | medium_tank_equipment_1 | medium_armor
-  | improved_medium_tank | medium_tank_equipment_2 |  
-  | advanced_medium_tank | medium_tank_equipment_3 |  
-  |   |   |  
-Boar Chariots | boar_chariots | dwarven_mechanized_equipment_1 | mechanised
-  | boar_chariots2 | dwarven_mechanized_equipment_2 |  
-  |   |   |  
-Scout Eagle | eagle_domestication | scout_plane_equipment_2 | scout_plane
-Fighter Eagle | fighter_eagle | fighter_equipment_1 | fighter
-Bomber Eagle | bomber_eagle | strat_bomber_equipment_2 | strat_bomber
-  |   |   |  
-Ballista | interwar_antitank | anti_tank_equipment_1 | anti-tank
-  | antitank2 | anti_tank_equipment_2 |  
-  | antitank5 | anti_tank_equipment_3 |  
-  |   |   |  
-Wind-Lance | interwar_antiair | anti_air_equipment_1 | AA
-  | antiair2 | anti_air_equipment_2 |  
-  | antiair5 | anti_air_equipment_3 |  
-  |   |   |  
-Siege-equipment | basic_heavy_tank | heavy_tank_equipment_1 | heavy_armor
-  | improved_heavy_tank | heavy_tank_equipment_2 |  
-  | advanced_heavy_tank | heavy_tank_equipment_3 |  
-  |   |   |  
-Siege Tower | super_heavy_tank | super_heavy_tank_equipment_1 | super_heavy_armor
-  |   |   |  
-Merchant Ship | convoy_tech | convoy | convoy
-  |   |   |  
-Longship | early_destroyer | destroyer_1 | destroyer
-  | basic_destroyer | destroyer_2 |  
-  | improved_destroyer | destroyer_3 |  
-  | advanced_destroyer | destroyer_4 |  
-  |   |   |  
-War Galley | early_light_cruiser | light_cruiser_1 | light_cruiser
-  | basic_light_cruiser | light_cruiser_2 |  
-  | improved_light_cruiser | light_cruiser_3 |  
-  | advanced_light_cruiser | light_cruiser_4 |  
-  |   |   |  
-Sailing Ship | early_heavy_cruiser | heavy_cruiser_1 | heavy_cruiser
-  | basic_heavy_cruiser | heavy_cruiser_2 |  
-  | improved_heavy_cruiser | heavy_cruiser_3 |  
-  | advanced_heavy_cruiser | heavy_cruiser_4 |  
-  |   |   |  
-Frigate / Ship of the Line | improved_battleship | battleship_3 | battleship
-  | advanced_battleship | battleship_4 |  
-  |   |   |  
-Scout Fellbeast | fellbeast_domestication | scout_plane_equipment_1 | scout_plane
-Fighter Fellbeast | fighter_fellbeast | fighter_equipment_0 | fighter
-Bomber Fellbeast | bomber_fellbeast | strat_bomber_equipment_1 | bomber
-  |   |   |  
-Orc Battering-ram | orc_battering_ram | orc_siege_equipment_1 | heavy_armor
-  |   |   |  
-GROND | grond | orc_siege_equipment_2 | grond_battalion
-  |   |   |  
-Troll | troll | archetype_troll_equipment | troll_units
+Chariots | mechanised_infantry | mechanized_equipment_1 | mechanised | mechanized
+  | mechanised_infantry2 | mechanized_equipment_2 |  |
+  | mechanised_infantry3 | mechanized_equipment_3 |  |
+  |   |   |  |
+Trading Caravan | basic_train | train_equipment_1 |  | train
+  | wartime_train | train_equipment_2 |  |
+  |   |   |  |
+Light Cavalry | gwtank | gw_tank_equipment | light_armor | armor
+  | basic_light_tank | light_tank_equipment_1 |  |
+  | improved_light_tank | light_tank_equipment_2 |  |
+  | advanced_light_tank | light_tank_equipment_3 |  |
+  |   |   |  |
+Lancers | basic_light_td | light_tank_destroyer_equipment_1 | light_tank_destroyer_brigade | armor/anti_tank
+  | improved_light_td | light_tank_destroyer_equipment_2 |  |
+  | advanced_light_td | light_tank_destroyer_equipment_3 |  |
+  |   |   |  |
+Mounted Archers | basic_light_art | light_tank_artillery_equipment_1 | light_sp_artillery_brigade | armor/artillery 
+  | improved_light_art | light_tank_artillery_equipment_2 |  |
+  | advanced_light_art | light_tank_artillery_equipment_3 |  |
+  |   |   |  |
+Heavy Cavalry | basic_medium_tank | medium_tank_equipment_1 | medium_armor | armor
+  | improved_medium_tank | medium_tank_equipment_2 |  |
+  | advanced_medium_tank | medium_tank_equipment_3 |  |
+  |   |   |  |
+Boar Chariots | boar_chariots | dwarven_mechanized_equipment_1 | mechanised | mechanized
+  | boar_chariots2 | dwarven_mechanized_equipment_2 |  |
+  |   |   |  |
+Scout Eagle | eagle_domestication | scout_plane_equipment_2 | scout_plane | scout_plane
+Fighter Eagle | fighter_eagle | fighter_equipment_1 | fighter | fighter
+Bomber Eagle | bomber_eagle | strat_bomber_equipment_2 | strat_bomber | strat_bomber
+  |   |   |  |
+Ballista | interwar_antitank | anti_tank_equipment_1 | anti-tank | anti_tank/infantry
+  | antitank2 | anti_tank_equipment_2 |  |
+  | antitank5 | anti_tank_equipment_3 |  |
+  |   |   |  |
+Wind-Lance | interwar_antiair | anti_air_equipment_1 | AA | anti_air/infantry
+  | antiair2 | anti_air_equipment_2 |  |
+  | antiair5 | anti_air_equipment_3 |  |
+  |   |   |  |
+Siege-equipment | basic_heavy_tank | heavy_tank_equipment_1 | heavy_armor | armor
+  | improved_heavy_tank | heavy_tank_equipment_2 |  |
+  | advanced_heavy_tank | heavy_tank_equipment_3 |  |
+  |   |   |  |
+Siege Tower | super_heavy_tank | super_heavy_tank_equipment_1 | super_heavy_armor | armor
+  |   |   |  |
+Merchant Ship | convoy_tech | convoy | convoy | convoy
+  |   |   |  |
+Longship | early_destroyer | destroyer_1 | destroyer | screen_ship
+  | basic_destroyer | destroyer_2 |  |
+  | improved_destroyer | destroyer_3 |  |
+  | advanced_destroyer | destroyer_4 |  |
+  |   |   |  |
+War Galley | early_light_cruiser | light_cruiser_1 | light_cruiser | screen_ship
+  | basic_light_cruiser | light_cruiser_2 |  |
+  | improved_light_cruiser | light_cruiser_3 |  |
+  | advanced_light_cruiser | light_cruiser_4 |  |
+  |   |   |  | |
+Sailing Ship | early_heavy_cruiser | heavy_cruiser_1 | heavy_cruiser | capital_ship
+  | basic_heavy_cruiser | heavy_cruiser_2 |  |
+  | improved_heavy_cruiser | heavy_cruiser_3 |  |
+  | advanced_heavy_cruiser | heavy_cruiser_4 |  |
+  |   |   |  |
+Frigate / Ship of the Line | improved_battleship | battleship_3 | battleship | capital_ship
+  | advanced_battleship | battleship_4 |  |
+  |   |   |  |
+Scout Fellbeast | fellbeast_domestication | scout_plane_equipment_1 | scout_plane | scout_plane
+Fighter Fellbeast | fighter_fellbeast | fighter_equipment_0 | fighter | fighter
+Bomber Fellbeast | bomber_fellbeast | strat_bomber_equipment_1 | bomber | strategic_bomber
+  |   |   |  |
+Orc Battering-ram | orc_battering_ram | orc_siege_equipment_1 | heavy_armor | armor
+  |   |   |  |
+GROND | grond | orc_siege_equipment_2 | grond_battalion | armor
+  |   |   |  |
+Troll | troll | archetype_troll_equipment | troll_units | armor
 
 
 
