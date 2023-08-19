@@ -39,3 +39,24 @@ There is a custom python-script that automatically generates the small, framed a
 It is located in `gfx/leaders/_small_portrait_gen` and produces the contents of a .gfx file as an output. Refer to the readme.txt in that folder.
 
 NOTE: It may require installing some additional dependencies
+
+
+# Advisor Icons
+
+For your character advisors should have a trait. Whereever that trait is defined, there should be a line "sprite = X"
+For idea-advisors, you will have to add a trait with  "sprite = X" (it can be otherwise empty) and give it to them
+
+The X you put in, depends on the slot the advisor takes up:
+
+2 : for research advisors
+3 : master of ships
+4 : architect
+5 : army high command
+8 : chief researcher
+10: treasurer
+12: chief advisor
+13: political advisor
+14: theorist 
+15: spymaster
+17: master of horses
+18: master of war
