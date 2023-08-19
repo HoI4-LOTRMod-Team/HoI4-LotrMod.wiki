@@ -60,6 +60,12 @@ global.ring_mor_max_attempts: The maximum interception attempts mordor is allowe
 character.health: current health of this character
 character.isdead: Is this character dead
 ROOT.fs_max_casualty_rate: The casualty rate at which an interception will be disengaged
+ROOT.ring_bop_casualties: The casualties this country had when the ring_bop_casualties decision was last taken
+ROOT.ring_bop_casualties_diff: The casualties this country has taken since the ring_bop_casualties decision was last taken
+ROOT.ring_bop_stability
+ROOT.ring_bop_stability_diff
+ROOT.ring_bop_warsupport
+ROOT.ring_bop_warsupport_diff
 global.fs_path: The id of the path the fellowship is going
 0: prelude
 1: cross mountains
