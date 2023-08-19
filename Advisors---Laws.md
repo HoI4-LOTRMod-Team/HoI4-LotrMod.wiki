@@ -48,6 +48,7 @@ For idea-advisors, you will have to add a trait with  "sprite = X" (it can be ot
 
 The X you put in, depends on the slot the advisor takes up:
 
+```
 2 : for research advisors
 3 : master of ships
 4 : architect
@@ -60,3 +61,4 @@ The X you put in, depends on the slot the advisor takes up:
 15: spymaster
 17: master of horses
 18: master of war
+```
