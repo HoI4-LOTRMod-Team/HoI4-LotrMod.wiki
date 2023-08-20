@@ -117,3 +117,42 @@ global.elven_alliance_members_against
 global.elven_alliance_members_in_favour
 global.elven_alliance_members_abstain
 ```
+
+
+## Galadriel's Mirror Stuff
+
+```
+m_has_storyline
+
+m_storyline_ritual
+m_storyline_ritual_completed
+m_storyline_ritual_rune_found
+m_storyline_ritual_knows_about_rune
+m_storyline_ritual_knows_about_ritual
+m_storyline_ritual_chosen_killed
+m_storyline_ritual_chosen_buffed
+m_storyline_ritual_has_given_name
+VAR: m_storyline_ritual_chosen
+VAR: m_storyline_ritual_spoken_name1
+VAR: m_storyline_ritual_spoken_name2
+VAR: m_storyline_ritual_spoken_name3
+
+
+m_storyline_illness
+m_storyline_illness_completed
+m_storyline_illness_started
+m_storyline_illness_knows_about_illness
+m_storyline_illness_knows_about_rift
+m_storyline_illness_knows_about_historian
+
+m_storyline_giant
+m_storyline_giant_completed
+m_storyline_giant_started
+m_storyline_giant_knows_about_missing_scouts
+m_storyline_giant_knows_about_mound
+m_storyline_giant_knows_about_giant
+m_storyline_giant_knows_about_researcher
+m_storyline_giant_has_failed
+m_storyline_giant_arrows
+m_storyline_giant_rod
+```
