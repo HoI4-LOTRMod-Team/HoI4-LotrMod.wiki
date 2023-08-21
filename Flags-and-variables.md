@@ -124,6 +124,12 @@ global.elven_alliance_members_abstain
 ```
 m_has_storyline
 
+mirror_has_had_fellowship_vision
+mirror_has_had_influence_vision
+mirror_has_had_place_vision
+mirror_has_had_fall_vision
+mirror_has_had_storyline
+
 m_storyline_ritual
 m_storyline_ritual_completed
 m_storyline_ritual_rune_found
