@@ -2,15 +2,12 @@
 
 Our mod uses several python scripts to automate certain image-editing tasks, as well as the creation of ´.gfx´ files.
 
-Currently, these are the scripts available:
-
-- For leader portraits (for advisors, unit-leaders, country leaders and operatives): `gfx/leaders/_small_portrait_gen`
-- For decision images: `gfx/interface/decisions/_decision_icon_masker`
-- For national spirits aka ideas: `gfx/interface/ideas/national_spirits`
-- For focus icons aka goals: `gfx/interface/goals/_goals_gfx_maker`
-- For event pictures: `gfx/event_pictures/_eventpictures_gen`
-
-All of these scripts work in a very similar fashion. Below is some basic documentation for each of them individually, but first here's some information that applies to all of them:
+Currently, the following functions are supported:
+- Automatically creating decision-icons with the correct transparency and GFX entries
+- Automatically create GFX entries for focus icons and their shines
+- Automatically crop and resize leader portraits to their advisor version and create GFX entries for both
+- Automatically crop report-event-pictures and create GFX entries
+- Automatically create GFX entries for national spirit icons
 
 ## Dependencies
 
@@ -26,21 +23,42 @@ To install it, do the following:
 - Download and install ImageMagick from [here](https://imagemagick.org/script/download.php#windows). This is required by python-wand to run on Windows.
 - Install python-wand by typing `pip install wand` into a commandline.
 
-## Using the scripts
+# Using the scripts
 
-Each script comes with a `readme.txt` file, which often just contains a single example command on how to run it.
-
-All scripts output the contents of a respective `.gfx` file to the console. You can copy-paste this manually into the correct file. Or, alternatively, you can simply use a pipe-operator to pipe the outputs into the correct file
-
-Example:
-```
-python.exe .\report_icons.py
-```
-
-Will simply output the contents of a gfx file that contains all the correct event icons. But
+Open a commandline (Powershell, for example) in the `tools/` folder and run
 
 ```
-python.exe .\report_icons.py | Out-File ../../../interface/report_event_pictures.gfx -Encoding ASCII
+python.exe .\make_gfx.py
 ```
 
-Will write that output into `interfcae/report_event_pictures.gfx` instead. The `|` is the pipe-operator.
+The program will automatically prompt you for what script/function you want to run and where to write the output to.
+
+You can also run these functions directly by supplying "-s [subscript] -o [outputfile]" arguments.
+
+## Functions and Commands
+
+Here are what functions (subscripts) you can use, what exactly they do and what command you should run to use them:
+
+### Decisions
+
+Command: `python.exe .\make_gfx.py -s decisions -o decisions`
+
+Effect: Will take every .dds file in `gfx\interface\decisions\unmasked`, give them the correct transparency, save the result into `gfx\interface\decisions` and then add a GFX entry for that file with the name `GFX_[file_name_without_dds]` into the `interface/decisions.gfx` file.
+
+### Focus icons
+
+Command: `python.exe .\make_gfx.py -s goals -o goals`
+
+Effect: Will take every .dds file in `gfx\interface\goals` and add a GFX entry for that file with the name `GFX_[file_name_without_dds]`, as well as the correct entry for the shine into `goals.gfx`.
+
+### National Spirits
+
+Command: `python.exe .\make_gfx.py -s spirits -o spirits`
+
+Effect: Will take every .dds file in `gfx\interface\ideas\national_spirits` and add a GFX entry for that file with the name `GFX_[file_name_without_dds]` into `spirits.gfx`.
+
+### Event pictures
+
+Command: `python.exe .\make_gfx.py -s report_eventpictures -o reporteventpictures`
+
+Effect: Will take every .dds file in `gfx\event_pictures\unmasked`, crop them correctly and add a GFX entry for that file with the name `GFX_[file_name_without_dds]` into `reporteventpictures.gfx`.
