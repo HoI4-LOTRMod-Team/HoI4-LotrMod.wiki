@@ -86,6 +86,19 @@ global.fs_members: Current members of the fellowship
 country.fs_hunting_party: The hunting party that will attempt to intercept the ring
 ```
 
+## Gameplan stuff
+
+```
+gameplan_fast_ideology_switch
+gameplan_fast_rearm
+gameplan_slow_buildup
+
+gameplan_going_unaligned
+gameplan_going_cooperative
+gameplan_going_revolutionary
+gamplan_going_belligerent
+```
+
 ## Elven-Assembly Stuff
 
 ```
