@@ -137,6 +137,14 @@ global.elven_alliance_members_abstain
 ```
 m_has_storyline
 
+mirror_predicted_gala_edicts_good
+mirror_predicted_gala_edicts_bad
+mirror_predicted_cele_edicts_good
+mirror_predicted_cele_edicts_bad
+mirror_predicted_redhorn
+mirror_predicted_isengard
+mirror_predicted_gundabad
+
 mirror_has_had_fellowship_vision
 mirror_has_had_influence_vision
 mirror_has_had_place_vision
