@@ -137,6 +137,8 @@ global.elven_alliance_members_abstain
 ```
 m_has_storyline
 
+(ARRAY) mirror_target_country_array
+
 mirror_predicted_gala_edicts_good
 mirror_predicted_gala_edicts_bad
 mirror_predicted_cele_edicts_good
