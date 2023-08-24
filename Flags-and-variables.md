@@ -139,7 +139,7 @@ m_has_storyline
 
 (ARRAY) mirror_targets_future: Array of countries LTH can look into the future of
 (ARRAY) mirror_targets_present: Array of countries LTH can look into the present of
-(ARRAY) mirror_targets_used: Array of countries LTH has looked into the past or future of
+(Country flag) mirror_used_as_target: LTH has looked into the past or present of this country
 
 mirror_predicted_gala_edicts_good
 mirror_predicted_gala_edicts_bad
