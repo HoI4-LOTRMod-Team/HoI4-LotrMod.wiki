@@ -144,6 +144,8 @@ mirror_predicted_cele_edicts_bad
 mirror_predicted_redhorn
 mirror_predicted_isengard
 mirror_predicted_gundabad
+mirror_predicted_vales_accept
+mirror_predicted_vales_decline
 
 mirror_has_had_fellowship_vision
 mirror_has_had_influence_vision
