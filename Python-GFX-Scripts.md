@@ -62,3 +62,15 @@ Effect: Will take every .dds file in `gfx\interface\ideas\national_spirits` and 
 Command: `python.exe .\make_gfx.py -s report_eventpictures -o reporteventpictures`
 
 Effect: Will take every .dds file in `gfx\event_pictures\unmasked`, crop them correctly and add a GFX entry for that file with the name `GFX_[file_name_without_dds]` into `reporteventpictures.gfx`.
+
+### Leader portraits
+
+Command: `python.exe .\make_gfx.py -s leaders -o leaders/lotr_leaders_dwarves 0_generic_Dwarves`
+
+Effect: Will take every .dds file in `gfx/leaders/0_generic_Dwarves`, create small versions with the grey frame and put them into `gfx/leaders/0_generic_Dwarves/small`.
+It will create a GFX entry for the large one called `GFX_[filename_without_dds]` and two entries for the small one: `GFX_[filename_without_dds]_small` and `GFX_idea_[filename_without_dds]`.
+All the GFX entries will be saved into the given output file.
+
+Naturally, you can call this command for any folder inside the gfx/leaders directory. Simply replace the last two arguments given in the command.
+Example:
+`python.exe .\make_gfx.py -s leaders -o leaders/lotr_leaders_men 0_generic_Men`
