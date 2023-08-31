@@ -12,6 +12,12 @@ fs_mirkwood_legolas/tauriel/noone
 fs_erebor_gimli/bombur/noone
 fs_gondor_boromir/faramir/noone
 fs_ring_seized: Some country has seized the ring and the fellowship doesnt exist anymore
+fs_lothlorien_invited: Lothlorien has a seat on Elronds council
+fs_lothlorien_haldir
+fs_lothlorien_orophin
+fs_lothlorien_none
+fs_elven_fellowship
+fs_ring_seized_in_lth
 gandalf_imprisoned
 gandalf_saruman_united
 saruman_betrayed_sauron
