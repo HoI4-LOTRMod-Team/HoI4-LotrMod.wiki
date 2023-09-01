@@ -18,7 +18,7 @@ fs_lothlorien_orophin
 fs_lothlorien_none
 fs_elven_fellowship
 fs_ring_seized_in_lth
-ring_merged_with_nenya
+one_ring_upgraded
 gandalf_imprisoned
 gandalf_saruman_united
 saruman_betrayed_sauron
