@@ -47,6 +47,7 @@ fs_hostile_attitude (country): Will likely try to intercept
 fs_interceptions_disabled (country): This country is not allowed to launch interception attempts
 lth_spider_cooperation
 lth_ent_cooperation
+whc_white_council_member
 ```
 ## Character flags
 
