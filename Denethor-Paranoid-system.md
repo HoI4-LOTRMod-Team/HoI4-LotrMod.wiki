@@ -30,3 +30,4 @@ In `gondor_scripted_effects.txt` you can find all the paranoid-related scripted 
 ### Scripted triggers
 In `gondor_scripted_triggers.txt` you can find all the paranoid-related scripted effects.
 * `is_denethor_paranoid` Will check if Gondor still has any of the paranoid ideas.
+* `could_denethor_paranoid_be_decreased` Will check if it can be decreased. Effectively checking if Gondor has GON_denethor_1 to GON_denethor_4
