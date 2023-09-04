@@ -9,6 +9,7 @@ The following things will trigger an increase of paranoid:
 * Isengard rebranding (by focus ISE)
 * Black Gate outskirts being annexed by Mordor (by focus MOR)
 * Declaring Aragorn as rightfully heir (by focus GON)
+* Isengard joining the Dark Pact
 
 The following can be done to decrease paranoid:
 * By completing the focus "Limit Denethor militair power"
