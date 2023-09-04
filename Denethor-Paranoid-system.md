@@ -19,3 +19,13 @@ The following can be done to decrease paranoid:
 
 ### Events
 All the events that increase the paranoid are defined within `Denethor_paranoid_chain.txt`
+
+### Scripted effects
+In `gondor_scripted_effects.txt` you can find all the paranoid-related scripted effects.
+`denethor_gets_more_paranoid` This will increase the paranoide. NOTE this only ups it if the country has GON_denethor_0 or higher
+`denethor_gets_less_paranoid` This will lower the paranoide. NOTE it doesn't remove it
+`remove_denethor_paranoid` This will remove the denethor paranoid idea no matter what stage it is
+
+### Scripted triggers
+In `gondor_scripted_triggers.txt` you can find all the paranoid-related scripted effects.
+`is_denethor_paranoid` Will check if Gondor still has any of the paranoid ideas.
