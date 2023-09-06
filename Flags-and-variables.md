@@ -122,6 +122,9 @@ country: is_elven_alliance_member
 
 global: ea_sanctions_unlocked
 
+global: ea_alliance_advanced_resolutions_unlocked
+global: ea_industry_advanced_resolutions_unlocked
+global: ea_expansion_advanced_resolutions_unlocked
 global: ea_trade_resolutions_unlocked
 global: ea_trade_advanced_resolutions_unlocked
 global: ea_peace_resolutions_unlocked
