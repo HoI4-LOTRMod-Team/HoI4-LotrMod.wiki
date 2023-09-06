@@ -120,6 +120,8 @@ global: ea_type_union
 global: ea_assembly_in_recess
 country: is_elven_alliance_member
 
+global: ea_sanctions_unlocked
+
 global: ea_trade_resolutions_unlocked
 global: ea_trade_advanced_resolutions_unlocked
 global: ea_peace_resolutions_unlocked
