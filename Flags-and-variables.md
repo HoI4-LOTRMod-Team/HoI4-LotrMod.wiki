@@ -113,6 +113,8 @@ gamplan_going_belligerent
 
 ```
 FLAGS:
+global: ea_elven_alliance_exists
+
 global: ea_vote_in_progress
 global: ea_type_hegemony
 global: ea_type_martial
