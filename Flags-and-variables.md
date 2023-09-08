@@ -107,6 +107,8 @@ gameplan_going_unaligned
 gameplan_going_cooperative
 gameplan_going_revolutionary
 gamplan_going_belligerent
+
+gameplan_elven_alliance
 ```
 
 ## Elven-Assembly Stuff
