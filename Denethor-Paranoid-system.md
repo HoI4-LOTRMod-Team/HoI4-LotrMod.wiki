@@ -11,6 +11,7 @@ The following things will trigger an increase of paranoid:
 * Declaring Aragorn as rightful heir (by focus GON)
 * Isengard joining the Dark Pact
 * Dol Amroth leaving Gondor as puppet
+* Rohan getting rid of Theoden
 
 The following can be done to decrease paranoid:
 * By completing the focus "Limit Denethor militair power"
