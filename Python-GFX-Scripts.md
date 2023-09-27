@@ -45,12 +45,12 @@ You can also run these functions directly by supplying "-s [subscript] -o [outpu
 
 Below is a list of what each bat-file script does and how it can be used:
 
-- *decisions:* Put your raw, unedited decision images into `gfx\interface\decisions\unmasked`, then run the script. Afterwards you can use `icon = GFX_[file_name]` in your decisions to give it the respective image with the correct transparency.
-- *eventpictures:* 
-- *goals:* 
-- *leaders:* 
-- *mios:* 
-- *newseventpictures:* 
-- *spirits:* 
-- *statemodifiers:* 
-- *traits:* 
+- *decisions:* Put your raw, unedited decision images into `gfx\interface\decisions\unmasked`, then run the script. Afterwards use `icon = GFX_[file_name]` in your decisions.
+- *eventpictures:* Put your raw, unedited pictures into `gfx\event_pictures\report_events\unmasked`, then run the script. Afterwards use `picture = GFX_[file_name]` in your events.
+- *goals:* Put your focus-icons into any folder inside `gfx\interface\goals`, then run the script. Afterwards use `icon = GFX_goal_[file_name]` in your focuses.
+- *leaders:* Put your large leader-portraits into any folder in `lotr\gfx\leaders`. When you run the script, enter the folder name. Afterwards use `GFX_[file_name_in_lowercase]` for the large portraits, and `GFX_idea_[file_name_in_lowercase]` for the smaller, framed portraits.
+- *mios:* Put your MIO traits, policies and emblems into the respective folder inside `gfx\interface\military_industrial_organization`, then run the script. Afterwards use `icon = GFX_[file_name]` in your MIOs.
+- *newseventpictures:* Put your raw, unedited pictures into `gfx\event_pictures\news_events\unmasked`, then run the script. Afterwards use `picture = GFX_[file_name]` in your news-events.
+- *spirits:* Put your national spirit icons into `gfx\interface\ideas\national_spirits`, then run the script. Afterwards use `picture = [file_name]` in your ideas.
+- *statemodifiers:* Put your state-modifier icons into `gfx\interface\state_modifiers` and run the script. Afterwards use `icon = GFX_[file_name]` in your dynamic modifiers.
+- *traits:* Put your unit-leader trait icons into `gfx\interface\traits` and run the script. Make sure to name your trait exactly the same as the file.
