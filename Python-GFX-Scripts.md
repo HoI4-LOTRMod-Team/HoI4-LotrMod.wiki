@@ -2,14 +2,9 @@
 
 Our mod uses several python scripts to automate certain image-editing tasks, as well as the creation of ´.gfx´ files.
 
-Currently, the following functions are supported:
-- Automatically creating decision-icons with the correct transparency and GFX entries
-- Automatically create GFX entries for focus icons and their shines
-- Automatically crop and resize leader portraits to their advisor version and create GFX entries for both
-- Automatically crop report-event-pictures and create GFX entries
-- Automatically create GFX entries for national spirit icons
-
 ## Dependencies
+
+To use these scripts you may have to install some dependencies. Look below for instructions:
 
 ### Python
 
@@ -25,52 +20,37 @@ To install it, do the following:
 
 # Using the scripts
 
+There are two primary ways of using the scripts: By running the bat-files, or by using the master-script.
+I recommend using the bat-files, as they further reduce the possibility of human error and keep things consistent.
+
+## Bat-Files
+
+To run a script using its bat-file is very simple:
+
+Inside the `tool/` folder, double-click on the `.bat` file of the script you want to run. That's it!
+
+## Master-script
+
 Open a commandline (Powershell, for example) in the `tools/` folder and run
 
 ```
 python.exe .\make_gfx.py
 ```
 
-The program will automatically prompt you for what script/function you want to run and where to write the output to.
+The master-script will automatically prompt you for what script/function you want to run and where to write the output to.
 
 You can also run these functions directly by supplying "-s [subscript] -o [outputfile]" arguments.
 
-## Functions and Commands
+# Scripts
 
-Here are what functions (subscripts) you can use, what exactly they do and what command you should run to use them:
+Below is a list of what each bat-file script does and how it can be used:
 
-### Decisions
-
-Command: `python.exe .\make_gfx.py -s decisions -o decisions`
-
-Effect: Will take every .dds file in `gfx\interface\decisions\unmasked`, give them the correct transparency, save the result into `gfx\interface\decisions` and then add a GFX entry for that file with the name `GFX_[file_name_without_dds]` into the `interface/decisions.gfx` file.
-
-### Focus icons
-
-Command: `python.exe .\make_gfx.py -s goals -o goals`
-
-Effect: Will take every .dds file in `gfx\interface\goals` and add a GFX entry for that file with the name `GFX_[file_name_without_dds]`, as well as the correct entry for the shine into `goals.gfx`.
-
-### National Spirits
-
-Command: `python.exe .\make_gfx.py -s spirits -o spirits`
-
-Effect: Will take every .dds file in `gfx\interface\ideas\national_spirits` and add a GFX entry for that file with the name `GFX_[file_name_without_dds]` into `spirits.gfx`.
-
-### Event pictures
-
-Command: `python.exe .\make_gfx.py -s report_eventpictures -o reporteventpictures`
-
-Effect: Will take every .dds file in `gfx\event_pictures\unmasked`, crop them correctly and add a GFX entry for that file with the name `GFX_[file_name_without_dds]` into `reporteventpictures.gfx`.
-
-### Leader portraits
-
-Command: `python.exe .\make_gfx.py -s leaders -o leaders/lotr_leaders_dwarves 0_generic_Dwarves`
-
-Effect: Will take every .dds file in `gfx/leaders/0_generic_Dwarves`, create small versions with the grey frame and put them into `gfx/leaders/0_generic_Dwarves/small`.
-It will create a GFX entry for the large one called `GFX_[filename_without_dds]` and two entries for the small one: `GFX_[filename_without_dds]_small` and `GFX_idea_[filename_without_dds]`.
-All the GFX entries will be saved into the given output file.
-
-Naturally, you can call this command for any folder inside the gfx/leaders directory. Simply replace the last two arguments given in the command.
-Example:
-`python.exe .\make_gfx.py -s leaders -o leaders/lotr_leaders_men 0_generic_Men`
+- *decisions:* Put your raw, unedited decision images into `gfx\interface\decisions\unmasked`, then run the script. Afterwards you can use `icon = GFX_[file_name]` in your decisions to give it the respective image with the correct transparency.
+- *eventpictures:* 
+- *goals:* 
+- *leaders:* 
+- *mios:* 
+- *newseventpictures:* 
+- *spirits:* 
+- *statemodifiers:* 
+- *traits:* 
