@@ -27,7 +27,7 @@ I recommend using the bat-files, as they further reduce the possibility of human
 
 To run a script using its bat-file is very simple:
 
-Inside the `tool/` folder, double-click on the `.bat` file of the script you want to run. That's it!
+Inside the `tools/` folder, double-click on the `.bat` file of the script you want to run. That's it!
 
 ## Master-script
 
