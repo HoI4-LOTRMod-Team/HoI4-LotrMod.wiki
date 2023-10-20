@@ -1,5 +1,6 @@
 ## Effects
 
+```
 ROOT sends THIS an event inviting them to their faction
 `ROH = { invite_to_faction = yes }`
 
@@ -20,9 +21,11 @@ ROOT steals tech bonus from THIS
 
 Retires the character, but shows "X dies" as the tooltip
 `MOR_sauron = { kill_character = yes }`
+```
 
 ## Triggers
 
+```
 Checks if THIS is the same race as ROOT
 `MIR = { is_same_race = yes }`
 
@@ -35,3 +38,4 @@ Checks if THIS is weaker or stronger than ROOT
 Checks it the AI of THIS has the same / a different gameplan as the AI of root
 `ERE = { is_going_same_path_as_root = yes }`
 `ERE = { is_going_different_path_as_root = yes }`
+```
