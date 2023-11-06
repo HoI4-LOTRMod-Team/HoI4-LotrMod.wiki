@@ -29,11 +29,11 @@ U (Updated custom focus tree)
 * Rohan (ROH) **O**
 * Umbar (UMB) **N**
 * Rhun (RHU) **U**
-* Lothlorien (LTH) **O**
+* Lothlorien (LTH) **U**
 * Pellardur (PEL) **N**
 * Mirkwood (MIR) **O**
 * Forodwaith (NEP) **N**
 * Mordor (MOR) **U**
 * Harad (HAR) **U**
-* Gondor (GON) **O**
+* Gondor (GON) **U**
 * Gundabad (GUN) **N**
