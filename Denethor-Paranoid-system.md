@@ -1,5 +1,4 @@
 
-**ATTENTION THIS IS NOT IN THE MOD YET. WILL BE ADDED IN THE NEXT UPDATE**<br/>
 When starting as Gondor you will have to deal with Denethor getting more and more paranoid about the situation going on with Mordor.
 The idea will be completely removed by crowing Aragorn as king. In total there are 5 stages. Going from `GON_denethor_0` to `GON_denethor_4`.
 
