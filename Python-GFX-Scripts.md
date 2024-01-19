@@ -62,3 +62,10 @@ Below is a list of what each bat-file script does and how it can be used:
 - *statemodifiers:* Put your state-modifier icons into `gfx\interface\state_modifiers` and run the script. Afterwards use `icon = GFX_[file_name]` in your dynamic modifiers.
 
 - *traits:* Put your unit-leader trait icons into `gfx\interface\traits` and run the script. Make sure to name your trait exactly the same as the file.
+
+### Flags script
+
+There's a script that automatically resizes flags to the medium and small sizes (as well as the large one if you provide a PNG).
+However, this particular script requires pillow to run.
+
+Simply run `pip install pillow` in a commandline, then the script should work fine.
