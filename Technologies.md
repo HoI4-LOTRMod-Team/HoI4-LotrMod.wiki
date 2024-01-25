@@ -78,6 +78,7 @@ lotr_elven_secrets
 lotr_elven_secrets_bow
 
 lotr_dwarven_secrets
+lotr_dwarven_secrets_mining
 lotr_dwarven_secrets_mithril
 lotr_dwarven_secrets_battlewagon
 
