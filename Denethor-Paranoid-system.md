@@ -18,6 +18,7 @@ The following can be done to decrease paranoid:
 * By completing the focus "Prepare for the growing threat north"
 * By completing the focus "Purge the crown loyalists"
 * By completing the focus "Enforce the military loyalty"
+* By completing the focus "Stand Our Ground"
 
 ### Events
 All the events that increase the paranoid are defined within `Denethor_paranoid_chain.txt`
