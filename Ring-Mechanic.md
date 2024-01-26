@@ -84,6 +84,6 @@ This example adds a message of "Mordor takes the ring". This is what each line d
 For specific/custom events, the prefix and suffix targets will likely both be 0.
 Whether they are 0 or not, make sure to have all four lines of code. Otherwise you risk screwing up the eventlog entirely :O
 
-### Corruption system
+## Corruption system
 There are 5 stages of corruption and all of those stages have a linked hidden national spirit for applying the effects. Those can be found in `common/ideas/ring_corruption.txt`. The corruption can go up or down by using the following scripted effects ring_corruption_percentage_down[_20] or ring_corruption_percentage_up[_20]. This and the logic of switching between the hidden national spirits can be found in `command/scripted_effects/ring_scripted_effects_common.txt`. 
 The effects that you can see in the decisions tab are custom variables that are set every time you switch when the on_add of the national spirit is run.
