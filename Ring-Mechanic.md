@@ -81,5 +81,9 @@ This example adds a message of "Mordor takes the ring". This is what each line d
 - The thirds line defines the message. In this case " takes the ring."
 - The final line makes sure the eventlog has a maximum length of 25. The eventlog is displayed through a recursive, scripted localization (`DisplayRingEventLog`). The limit on recursion depth is quite low, so remember calling this, or you will get faulty stuff in the log.
 
-For specific/custom events, the prefix and suffix targets will likely bothj be 0.
+For specific/custom events, the prefix and suffix targets will likely both be 0.
 Whether they are 0 or not, make sure to have all four lines of code. Otherwise you risk screwing up the eventlog entirely :O
+
+### Corruption system
+There are 5 stages of corruption and all of those stages have a linked hidden national spirit for applying the effects. Those can be found in `common/ideas/ring_corruption.txt`. The corruption can go up or down by using the following scripted effects ring_corruption_percentage_down[_20] or ring_corruption_percentage_up[_20]. This and the logic of switching between the hidden national spirits can be found in `command/scripted_effects/ring_scripted_effects_common.txt`. 
+The effects that you can see in the decisions tab are custom variables that are set every time you switch when the on_add of the national spirit is run.
