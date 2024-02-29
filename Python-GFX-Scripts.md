@@ -66,6 +66,6 @@ Below is a list of what each bat-file script does and how it can be used:
 ### Flags script
 
 There's a script that automatically resizes flags to the medium and small sizes (as well as the large one if you provide a PNG).
-However, this particular script requires pillow to run.
+However, this particular script requires `pillow` as an additional dependency to run. (don't ask why)
 
 Simply run `pip install pillow` in a commandline, then the script should work fine.
