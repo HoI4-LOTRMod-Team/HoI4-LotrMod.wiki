@@ -111,88 +111,89 @@ To help with the confusion, here's what each equipment-type translates into:
 
 
 
-LOTR Unit | Tech | Equipment | Unit | Equipment-Type
--- | -- | -- | -- | --
-  |   |   |   |  
-Wagons | motorised_infantry | motorized_equipment_1 | motorized | motorized
-  |   |   |  |
-Archer-Chariots | motorized_rocket_unit | motorized_rocket_equipment_1 | motorized_rocket_brigade | artillery/motorized/rocket
-  | motorized_rocket_unit2 | motorized_rocket_equipment_2 |  | 
-  |   |   |  
-Chariots | mechanised_infantry | mechanized_equipment_1 | mechanised | mechanized
-  | mechanised_infantry2 | mechanized_equipment_2 |  |
-  | mechanised_infantry3 | mechanized_equipment_3 |  |
-  |   |   |  |
-Trading Caravan | basic_train | train_equipment_1 |  | train
-  | wartime_train | train_equipment_2 |  |
-  |   |   |  |
-Light Cavalry | gwtank | gw_tank_equipment | light_armor | armor
-  | basic_light_tank | light_tank_equipment_1 |  |
-  | improved_light_tank | light_tank_equipment_2 |  |
-  | advanced_light_tank | light_tank_equipment_3 |  |
-  |   |   |  |
-Lancers | basic_light_td | light_tank_destroyer_equipment_1 | light_tank_destroyer_brigade | armor/anti_tank
-  | improved_light_td | light_tank_destroyer_equipment_2 |  |
-  | advanced_light_td | light_tank_destroyer_equipment_3 |  |
-  |   |   |  |
-Mounted Archers | basic_light_art | light_tank_artillery_equipment_1 | light_sp_artillery_brigade | armor/artillery 
-  | improved_light_art | light_tank_artillery_equipment_2 |  |
-  | advanced_light_art | light_tank_artillery_equipment_3 |  |
-  |   |   |  |
-Heavy Cavalry | basic_medium_tank | medium_tank_equipment_1 | medium_armor | armor
-  | improved_medium_tank | medium_tank_equipment_2 |  |
-  | advanced_medium_tank | medium_tank_equipment_3 |  |
-  |   |   |  |
-Boar Chariots | boar_chariots | dwarven_mechanized_equipment_1 | mechanised | mechanized
-  | boar_chariots2 | dwarven_mechanized_equipment_2 |  |
-  |   |   |  |
-Scout Eagle | eagle_domestication | scout_plane_equipment_2 | scout_plane | scout_plane
-Fighter Eagle | fighter_eagle | fighter_equipment_1 | fighter | fighter
-Bomber Eagle | bomber_eagle | strat_bomber_equipment_2 | strat_bomber | strat_bomber
-  |   |   |  |
-Ballista | interwar_antitank | anti_tank_equipment_1 | anti-tank | anti_tank/infantry
-  | antitank2 | anti_tank_equipment_2 |  |
-  | antitank5 | anti_tank_equipment_3 |  |
-  |   |   |  |
-Wind-Lance | interwar_antiair | anti_air_equipment_1 | AA | anti_air/infantry
-  | antiair2 | anti_air_equipment_2 |  |
-  | antiair5 | anti_air_equipment_3 |  |
-  |   |   |  |
-Siege-equipment | basic_heavy_tank | heavy_tank_equipment_1 | heavy_armor | armor
-  | improved_heavy_tank | heavy_tank_equipment_2 |  |
-  | advanced_heavy_tank | heavy_tank_equipment_3 |  |
-  |   |   |  |
-Siege Tower | super_heavy_tank | super_heavy_tank_equipment_1 | super_heavy_armor | armor
-  |   |   |  |
-Merchant Ship | convoy_tech | convoy | convoy | convoy
-  |   |   |  |
-Longship | early_destroyer | destroyer_1 | destroyer | screen_ship
-  | basic_destroyer | destroyer_2 |  |
-  | improved_destroyer | destroyer_3 |  |
-  | advanced_destroyer | destroyer_4 |  |
-  |   |   |  |
-War Galley | early_light_cruiser | light_cruiser_1 | light_cruiser | screen_ship
-  | basic_light_cruiser | light_cruiser_2 |  |
-  | improved_light_cruiser | light_cruiser_3 |  |
-  | advanced_light_cruiser | light_cruiser_4 |  |
-  |   |   |  | |
-Sailing Ship | early_heavy_cruiser | heavy_cruiser_1 | heavy_cruiser | capital_ship
-  | basic_heavy_cruiser | heavy_cruiser_2 |  |
-  | improved_heavy_cruiser | heavy_cruiser_3 |  |
-  | advanced_heavy_cruiser | heavy_cruiser_4 |  |
-  |   |   |  |
-Frigate / Ship of the Line | improved_battleship | battleship_3 | battleship | capital_ship
-  | advanced_battleship | battleship_4 |  |
-  |   |   |  |
-Scout Fellbeast | fellbeast_domestication | scout_plane_equipment_1 | scout_plane | scout_plane
-Fighter Fellbeast | fighter_fellbeast | fighter_equipment_0 | fighter | fighter
-Bomber Fellbeast | bomber_fellbeast | strat_bomber_equipment_1 | bomber | strategic_bomber
-  |   |   |  |
-Orc Battering-ram | orc_battering_ram | orc_siege_equipment_1 | heavy_armor | armor
-  |   |   |  |
-GROND | grond | orc_siege_equipment_2 | grond_battalion | armor
-  |   |   |  |
-Troll | troll | archetype_troll_equipment | troll_units | armor
+| LOTR-Unit         | Unit Name         | Equipment Archetype        | Equipments                   | Tech                    |
+|-------------------|-------------------|----------------------------|------------------------------|-------------------------|
+|                   |                   |                            |                              |                         |
+| Wagons            | motorized         | motorized_equipment        | motorized_equipment_1        | horse_drawn_infantry    |
+|                   |                   |                            |                              |                         |
+| Archer-Chariots   | archer_chariot    | archer_chariot_chassis     | archer_chariot_chassis_0     | archer_chariot_unit     |
+|                   |                   |                            | archer_chariot_chassis_1     | archer_chariot_unit2    |
+|                   |                   |                            |                              |                         |
+| Chariots          | chariot           | chariot_chassis            | chariot_chassis_0            | chariot_unit            |
+|                   |                   |                            | chariot_chassis_1            | chariot_unit2           |
+|                   |                   |                            | chariot_chassis_2            | chariot_unit3           |
+|                   |                   |                            |                              |                         |
+| Trading Caravan   | train             | train_equipment            | train_equipment_1            | basic_train             |
+|                   |                   |                            | train_equipment_2            | wartime_train           |
+|                   |                   |                            |                              |                         |
+| Light Cavalry     | light_cavalry     | light_cavalry_chassis      | light_cavalry_chassis_0      | basic_cav               |
+|                   |                   |                            | light_cavalry_chassis_1      | lancer_cav1             |
+|                   |                   |                            | light_cavalry_chassis_2      | light_cav3              |
+|                   |                   |                            | light_cavalry_chassis_3      | light_cav4              |
+|                   |                   |                            |                              |                         |
+| Lancers           | lancer_cavalry    | lancer_cavalry_chassis     | lancer_cavalry_chassis_0     | lancer_cav1             |
+|                   |                   |                            | lancer_cavalry_chassis_1     | lancer_cav2             |
+|                   |                   |                            | lancer_cavalry_chassis_2     | lancer_cav3             |
+|                   |                   |                            |                              |                         |
+| Mounted Archers   | archer_cavalry    | archer_cavalry_chassis     | archer_cavalry_chassis_0     | archer_cav1             |
+|                   |                   |                            | archer_cavalry_chassis_1     | archer_cav2             |
+|                   |                   |                            | archer_cavalry_chassis_2     | archer_cav3             |
+|                   |                   |                            |                              |                         |
+| Heavy Cavalry     | heavy_cavalry     | heavy_cavalry_chassis      | heavy_cavalry_chassis_0      | heavy_cav1              |
+|                   |                   |                            | heavy_cavalry_chassis_1      | heavy_cav2              |
+|                   |                   |                            | heavy_cavalry_chassis_2      | heavy_cav3              |
+|                   |                   |                            |                              |                         |
+| Ballista          | anti_tank_brigade | anti_tank_equipment        | anti_tank_equipment_1        | ballista_0              |
+|                   |                   |                            | anti_tank_equipment_2        | ballista_1              |
+|                   |                   |                            | anti_tank_equipment_3        | ballista_2              |
+|                   |                   |                            |                              |                         |
+| Wind-Lance        | anti_air_brigade  | anti_air_equipment         | anti_air_equipment_1         | windlance_0             |
+|                   |                   |                            | anti_air_equipment_2         | windlance_1             |
+|                   |                   |                            | anti_air_equipment_3         | windlance_2             |
+|                   |                   |                            |                              |                         |
+| Siege-equipment   | siege_unit        | siege_machine_chassis      | siege_machine_chassis_0      | siege_equipment_0       |
+|                   |                   |                            | siege_machine_chassis_1      | siege_equipment_1       |
+|                   |                   |                            | siege_machine_chassis_2      | siege_equipment_2       |
+|                   |                   |                            |                              |                         |
+| Catapult          | catapult          | catapult_chassis           | catapult_chassis_0           | catapult_0              |
+|                   | support_catapult  |                            | catapult_chassis_1           | catapult_1              |
+|                   |                   |                            |                              |                         |
+| Merchant Ship     | convoy            | convoy                     | convoy                       | merchant_ship           |
+|                   |                   |                            |                              |                         |
+| Longship          | longship          | longship_hull              | longship_hull_0              | longship_0              |
+|                   |                   |                            | longship_hull_1              | longship_1              |
+|                   |                   |                            | longship_hull_2              | longship_2              |
+|                   |                   |                            | longship_hull_3              | longship_3              |
+|                   |                   |                            |                              |                         |
+| War Galley        | galley            | galley_hull                | galley_hull_0                | war_galley_0            |
+|                   |                   |                            | galley_hull_1                | war_galley_1            |
+|                   |                   |                            | galley_hull_2                | war_galley_2            |
+|                   |                   |                            | galley_hull_3                | war_galley_3            |
+|                   |                   |                            |                              |                         |
+| Caravel           | caravel           | caravel_hull               | caravel_hull_0               | caravel_0               |
+|                   |                   |                            | caravel_hull_1               | caravel_1               |
+|                   |                   |                            | caravel_hull_2               | caravel_2               |
+|                   |                   |                            | caravel_hull_3               | caravel_3               |
+|                   |                   |                            |                              |                         |
+| Carrack           | carrack           | carrack_hull               | carrack_hull_0               | carrack_0               |
+|                   |                   |                            | carrack_hull_1               | carrack_1               |
+|                   |                   |                            |                              |                         |
+| Eagles/Fellbeasts | strat_bomber      | archetype_generic_airframe | scout_eagle_airframe         |                         |
+|                   |                   |                            | scout_eagle_airframe_0       | eagle_domestication     |
+|                   |                   |                            | fighter_eagle_airframe       |                         |
+|                   |                   |                            | fighter_eagle_airframe_0     | fighter_eagle           |
+|                   |                   |                            | fighter_eagle_airframe_1     | fighter_eagle_2         |
+|                   |                   |                            | bomber_eagle_airframe        |                         |
+|                   |                   |                            | bomber_eagle_airframe_0      | bomber_eagle            |
+|                   |                   |                            | bomber_eagle_airframe_1      | bomber_eagle_2          |
+|                   |                   |                            | scout_fellbeast_airframe     |                         |
+|                   |                   |                            | scout_fellbeast_airframe_0   | fellbeast_domestication |
+|                   |                   |                            | fighter_fellbeast_airframe   |                         |
+|                   |                   |                            | fighter_fellbeast_airframe_0 | fighter_fellbeast       |
+|                   |                   |                            | fighter_fellbeast_airframe_1 | fighter_fellbeast_2     |
+|                   |                   |                            | bomber_fellbeast_airframe    |                         |
+|                   |                   |                            | bomber_fellbeast_airframe_0  | bomber_fellbeast        |
+|                   |                   |                            | bomber_fellbeast_airframe_1  | bomber_fellbeast_2      |
 
 
 
