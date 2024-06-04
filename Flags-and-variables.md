@@ -33,6 +33,7 @@ rivendell_has_fallen: Rivendell has fallen to the forces of evil
 gondor_has_fallen: Gondor has fallen to the forces of evil
 fs_disable_corruption_decision (mordor country flag)
 fs_disable_ring_destruction (country flag)
+angmar_released_sauron
 ```
 ## Country flags
 
