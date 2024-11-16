@@ -34,6 +34,7 @@ Unaligned:
 - survivalist
 - defensive
 - vigilant
+- aloof
 
 If you add/remove any of these, make sure to ammend the following file, so that the localization etc. still work:
 in scripted_localisation/subideology_scripted_localization.txt add an entry for their localization and their icon
