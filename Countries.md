@@ -26,7 +26,7 @@ U (Updated custom focus tree)
 * Dagorlad (DAG) **N**
 * Khand (KND) **O**
 * Isengard (ISE) **O**
-* Rohan (ROH) **O**
+* Rohan (ROH) **U**
 * Umbar (UMB) **N**
 * Rhun (RHU) **U**
 * Lothlorien (LTH) **U**
