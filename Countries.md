@@ -2,10 +2,10 @@ N (No custom focus tree)
 O (Outdated custom focus tree)
 U (Updated custom focus tree)
 ***
-#Anduin (VAL) **N**  
-#Angmar (ANG) **U**  
-#Arthedain (ART) **O**  
-#Cardolan (CAR) **N**  
+# Anduin (VAL) **N**  
+# Angmar (ANG) **U**  
+# Arthedain (ART) **O**  
+# Cardolan (CAR) **N**  
 # Dagorlad (DAG) **N**  
 # Dale (DAL) **N**  
 # Dol Guldur (DGU) **N**  
@@ -36,3 +36,4 @@ U (Updated custom focus tree)
 # Shire (SHI) **O**  
 # Spiders (SPI) **O**  
 # Umbar (UMB) **N**  
+***
