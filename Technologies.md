@@ -144,6 +144,8 @@ To help with the confusion, here's what each equipment-type translates into:
 | Heavy Cavalry     | heavy_cavalry     | heavy_cavalry_chassis      | heavy_cavalry_chassis_0      | heavy_cav1              |
 |                   |                   |                            | heavy_cavalry_chassis_1      | heavy_cav2              |
 |                   |                   |                            | heavy_cavalry_chassis_2      | heavy_cav3              |
+|                   |                   |                            | goat_rider_equipment_1       | goat_riders             |
+|                   |                   |                            | goat_rider_equipment_2       | goat_riders_2           |
 |                   |                   |                            |                              |                         |
 | Ballista          | anti_tank_brigade | anti_tank_equipment        | anti_tank_equipment_1        | ballista_0              |
 |                   |                   |                            | anti_tank_equipment_2        | ballista_1              |
