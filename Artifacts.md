@@ -1,4 +1,4 @@
-Artifacts effectively are essentially ideas, except that they have an active effect and show up in a different spot (the artifacts tab).
+Artifacts are essentially ideas, except that they have an active effect and show up in a different spot (the artifacts tab).
 
 You can check if a country has an artifact, add an artifact, remove and artifact, swap artifacts etc. just as you would with regular ideas/spirits. Some examples:
 
