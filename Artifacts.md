@@ -60,3 +60,25 @@ lotr_artifacts_effects__artifact_[insert artifact name] = {
 ```
 
 That's it. You don't need to do anything else!
+
+## Assigning starting artifacts
+
+You can *not* assign an artifact a country starts with in history files like in history/countries. It will not work.
+
+Instead, you need to assign them in on_startup on_actions.
+
+In the base mod, starting artifacts are assigned through the `assign_starting_artifacts` scripted effect in `common/scripted_effects/00_lotr_artifacts_effects.txt`, which gets called in on_startup from `on_actions/00_lotr_globals.txt`.
+
+If you are working on the base mod, simply modify the assign_starting_artifacts effect to assign new starting artifacts.
+
+If you are working on a sub-mod, please create an on_startup on action in some arbitrary file and assign it there like so:
+
+```
+on_actions = {
+	on_startup = {
+		effect = {
+			MOR = { add_ideas = artifact_saurons_mace }
+		}
+	}
+}
+```
